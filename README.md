@@ -8,4 +8,8 @@
 
 ## Deskripsi singkat:
 
-Final Project kelompok kami adalah membuat sebuah animasi dengna perkiraan durasi 64 detik untuk trailer game FP mata kuliah gim cerdas.
+Final Project kelompok kami adalah membuat sebuah animasi dengan perkiraan durasi 64 detik untuk trailer game FP mata kuliah gim cerdas.
+
+## Versi Blender
+
+Kelompok kami akan menggunakan versi blender 5.1 untuk sementara ini.
