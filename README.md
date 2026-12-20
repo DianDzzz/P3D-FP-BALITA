@@ -13,3 +13,23 @@ Final Project kelompok kami adalah membuat sebuah animasi dengan perkiraan duras
 ## Versi Blender
 
 Kelompok kami akan menggunakan versi blender 5.1 untuk sementara ini.
+
+## Objek Desain Sendiri
+
+Objek yang akan kami desain sendiri untuk project kali ini adalah:
+
+1. sendok
+2. garpu
+3. mangkok(beda dari mangkok asset gerobak bawaan)
+4. botol saus(beda dari botol asset gerobak bawaan)
+5. ponsel
+6. baliho
+7. tempat sampah
+8. barikade
+9. lampu jalan
+10. kamar kost
+11. lapangan bola
+
+## Objek Impor
+
+Objek yang kami impor terdapat semua pada file CREDITS.md
