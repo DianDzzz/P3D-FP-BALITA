@@ -12,7 +12,7 @@ Final Project kelompok kami adalah membuat sebuah animasi dengan perkiraan duras
 
 ## Versi Blender
 
-Kelompok kami akan menggunakan versi blender 5.1 untuk sementara ini.
+Kelompok kami akan menggunakan versi blender 5.2.
 
 ## Objek Desain Sendiri
 
