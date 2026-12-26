@@ -1,5 +1,13 @@
 # Credits
 
+## Audio dan produksi trailer
+
+Musik instrumental, suasana kota, sirene, dering telepon, ketikan, denting mangkuk, dan dua suara fiktif dibuat dengan OpenAI Sound untuk proyek ini. Dialog diadaptasi dari naskah S05 dalam *Trailer Mencuri SuPerSeNo – Rencana P3D FP*. Penyuntingan, filter telepon, dan pencampuran audio menggunakan FFmpeg. Hasil campuran stereo ada di [Morioh_mix.wav](audio/Morioh_mix.wav) dan teks dialog di [Dialog_ID.srt](audio/Dialog_ID.srt).
+
+Model di [Morioh.blend](assets/ustu/Morioh.blend), penataan kamera, material prosedural, serta pencahayaan dibuat dengan bantuan Codex melalui Python API Blender. Lapangan, robot dan perlengkapan pertandingan berasal dari [Kickoff_RoboCup.blend](assets/ustu/Kickoff_RoboCup.blend) milik Ustu. Baliho tipografi dan siluet massa merupakan elemen sementara. Lihat [catatan produksi](docs/Ustu.md) untuk batasan versi ini.
+
+## Aset eksternal
+
 Dibawah adalah list asset yang kami gunakan dari online, terdapat dari Sketchfab dan Unity Asset Store.
 
 1. Karakter Utama: [sketchfab.com/3d-models/ready-player-me-male-avatar-vrchatgame-f3a7ba3f857646598120cd195348cae6](https://sketchfab.com/3d-models/ready-player-me-male-avatar-vrchatgame-f3a7ba3f857646598120cd195348cae6)
