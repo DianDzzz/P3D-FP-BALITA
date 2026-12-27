@@ -4,7 +4,22 @@
 
 Musik instrumental, suasana kota, sirene, dering telepon, ketikan, denting mangkuk, dan dua suara fiktif dibuat dengan OpenAI Sound untuk proyek ini. Dialog diadaptasi dari naskah S05 dalam *Trailer Mencuri SuPerSeNo – Rencana P3D FP*. Penyuntingan, filter telepon, dan pencampuran audio menggunakan FFmpeg. Hasil campuran stereo ada di [Morioh_mix.wav](audio/Morioh_mix.wav) dan teks dialog di [Dialog_ID.srt](audio/Dialog_ID.srt).
 
-Model di [Morioh.blend](assets/ustu/Morioh.blend), penataan kamera, material prosedural, serta pencahayaan dibuat dengan bantuan Codex melalui Python API Blender. Lapangan, robot dan perlengkapan pertandingan berasal dari [Kickoff_RoboCup.blend](assets/ustu/Kickoff_RoboCup.blend) milik Ustu. Baliho tipografi dan siluet massa merupakan elemen sementara. Lihat [catatan produksi](docs/Ustu.md) untuk batasan versi ini.
+### Kontribusi Ustu
+
+Ustu menggunakan Codex dan Python API Blender untuk membuat tong, barikade dan lampu jalan di [Morioh.blend](assets/ustu/Morioh.blend), material prosedural, api, percikan, uap, siluet massa, tata cahaya dan kamera. Ustu menyediakan [Kickoff_RoboCup.blend](assets/ustu/Kickoff_RoboCup.blend) berisi arena, robot Sigmaban dan Booster K1 serta perlengkapan pertandingan. [Catatan produksi](docs/Ustu.md) menjelaskan proses integrasi dan penyuntingan.
+
+Scene utama menautkan gedung, kamar, gerobak dan ponsel dari berkas Didan. Tim menyesuaikan posisi dan material gerobak serta laptop dan memakai salinan properti untuk pengujian animasi. Kredit hynect dan Godspeed beserta lisensi CC BY 4.0 tercantum di bawah. Animasi pemain dan baliho Funny Valentine dari *Steel Ball Run* karya Hirohiko Araki mengikuti [serah terima Wayan](docs/Wayan_Handover.md). Tim masih perlu mengonfirmasi lisensi avatar dan izin publikasi baliho.
+
+| Sumber OpenAI Sound dalam folder `audio/` | Penggunaan |
+|---|---|
+| `music-64s-a455ded3153c.wav` | Musik trailer dan demo |
+| `music-64s-4497e6b26175.wav` | Suasana kota |
+| `music-9s-fd2761674858.wav` | Sirene |
+| `music-3.5s-fff3189faf5f.wav` | Dering telepon |
+| `music-30s-5168e131a3f9.wav` | Suara teman melalui telepon |
+| `music-30s-e4e33feb654a.wav` | Jawaban pemain |
+| `music-8.7s-6bea4a6c2d2b.wav` | Ketikan |
+| `music-6s-aab04553ab59.wav` | Denting sendok dan mangkuk |
 
 ## Aset eksternal
 
