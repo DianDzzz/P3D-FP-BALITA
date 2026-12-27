@@ -6,7 +6,7 @@ Musik instrumental, suasana kota, sirene, dering telepon, ketikan, denting mangk
 
 ### Kontribusi Ustu
 
-Ustu menggunakan Codex dan Python API Blender untuk membuat tong, barikade dan lampu jalan di [Morioh.blend](assets/ustu/Morioh.blend), material prosedural, api, percikan, uap, siluet massa, tata cahaya dan kamera. Ustu menyediakan [Kickoff_RoboCup.blend](assets/ustu/Kickoff_RoboCup.blend) berisi arena, robot Sigmaban dan Booster K1 serta perlengkapan pertandingan. [Catatan produksi](docs/Ustu.md) menjelaskan proses integrasi dan penyuntingan.
+Ustu menggunakan Codex dan Python API Blender untuk membuat tong, barikade dan lampu jalan di [Morioh.blend](assets/ustu/Morioh.blend), material prosedural, model mobil, detail trotoar, api, asap, percikan, uap, siluet massa, antarmuka pencarian arsip, animasi judul, tata cahaya dan kamera. Ustu menyediakan [Kickoff_RoboCup.blend](assets/ustu/Kickoff_RoboCup.blend) berisi arena, robot Sigmaban dan Booster K1 serta perlengkapan pertandingan. [Catatan produksi](docs/Ustu.md) menjelaskan proses integrasi dan penyuntingan.
 
 Scene utama menautkan gedung, kamar, gerobak dan ponsel dari berkas Didan. Tim menyesuaikan posisi dan material gerobak serta laptop dan memakai salinan properti untuk pengujian animasi. Kredit hynect dan Godspeed beserta lisensi CC BY 4.0 tercantum di bawah. Animasi pemain dan baliho Funny Valentine dari *Steel Ball Run* karya Hirohiko Araki mengikuti [serah terima Wayan](docs/Wayan_Handover.md). Tim masih perlu mengonfirmasi lisensi avatar dan izin publikasi baliho.
 
