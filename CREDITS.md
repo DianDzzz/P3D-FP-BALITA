@@ -38,7 +38,7 @@ Dibawah adalah list asset yang kami gunakan dari online, terdapat dari Sketchfab
 11. Window: This work is based on "Window - 6MB" (https://sketchfab.com/3d-models/window-6mb-02676f3f1ddc4165b429667ac0323e39) by adventurer (https://sketchfab.com/ahmagh2e) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
 12. Mai Sakurajima action figure: This work is based on "Mai Sakurajima - Seishun Buta Yarō" (https://sketchfab.com/3d-models/mai-sakurajima-seishun-buta-yaro-5bbb1b2c587c44f38afd9e12960fc1fb) by sniffli (https://sketchfab.com/snifflihail) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
 13. Funny Valentine picture for Baliho: gambar merupakan hasil karya Hirohiko Araki Sensei tetapi hasil desain baliho merupakan pekerjaan sendiri, hanya karakter Funny Valentine yang kami gunakan.
-14. Material BlenderKit (lisensi royalty free, kecuali disebutkan lain), dipakai pada kamar kost. Tautan: https://www.blenderkit.com/asset-gallery-detail/[id masing masing dibawah ini]<id></id>
+14. Material BlenderKit (lisensi royalty free, kecuali disebutkan lain), dipakai pada kamar kost. Tautan: https://www.blenderkit.com/asset-gallery-detail/[id masing masing dibawah ini]
     - Brown tiles - caffelatte, oleh Flavio Croce (id 92e4454d-052b-49dd-a7ff-43c1c39ac4f5)
     - White Ceramic tiles, oleh Flavio Croce (id b749976b-e1e0-4fc8-8495-a5f7f2b70c6a)
     - Brushed Aluminum, oleh IJ Design Studio Jalili (id 5bcd79eb-fdd8-41c3-b6c2-2900f5d9c6a9)
