@@ -27,7 +27,7 @@ Objek yang akan kami desain sendiri untuk project kali ini adalah:
 7. tempat sampah
 8. barikade
 9. lampu jalan
-10. kamar kost
+10. kamar kost (rak, meja, kasur, lemari, lantai, dinding, atap, dan figur Rotom dibuat sendiri; toilet, shower, bidet, kursi, jendela, laptop, dan figur Sakurajima diimpor, lihat CREDITS.md)
 11. lapangan bola
 
 ## Objek Impor
