@@ -57,6 +57,7 @@ print("building: removed %d of %d duplicate wall faces" % (len(dup), total))
 def img_node(nt, filename, colorspace, x, y):
     n = nt.nodes.new("ShaderNodeTexImage")
     n.image = bpy.data.images.load(TEX + filename, check_existing=True)
+    n.image.filepath = bpy.path.relpath(TEX + filename)   # store a RELATIVE path so it works on every computer
     n.image.colorspace_settings.name = colorspace
     n.location = (x, y)
     return n
