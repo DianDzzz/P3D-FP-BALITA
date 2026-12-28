@@ -51,3 +51,4 @@ Dibawah adalah list asset yang kami gunakan dari online, terdapat dari Sketchfab
     - Rough White Wall Plaster, oleh Can Of Textures (id f2648fcb-c4bb-473d-976c-3ec280dc4dd1)
     - Warm Beige Grunge Concrete, oleh stray designer (id 167bdc38-38d6-4336-893f-4aa02f5ae333)
     - White office wall, oleh Rafayellow Donatelo (id b5770297-5716-4fa1-94c5-6b4940386d52)
+15. Heartache (Song): 🎶 Terms of Use of music in rendered video | 🎺 Feel free to use this in your own content as long as you provide proper credits to me, and the original artists/composers. Do not reupload these as is, or as part of compilation videos. I am not responsible for any copyright-related issues initiated by third parties. The original music is By Toby Fox but this version is the orchestral version By Karu. the song named Heartache for game undertale.
