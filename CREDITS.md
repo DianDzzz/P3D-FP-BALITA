@@ -4,11 +4,13 @@
 
 Musik instrumental, suasana kota, sirene, dering telepon, ketikan, denting mangkuk, dan dua suara fiktif dibuat dengan OpenAI Sound untuk proyek ini. Dialog diadaptasi dari naskah S05 dalam *Trailer Mencuri SuPerSeNo – Rencana P3D FP*. Penyuntingan, filter telepon, dan pencampuran audio menggunakan FFmpeg. Hasil campuran stereo ada di [Morioh_mix.wav](audio/Morioh_mix.wav) dan teks dialog di [Dialog_ID.srt](audio/Dialog_ID.srt).
 
+**Status audio v4, 28 Desember 2026.** Kedua suara OpenAI Sound menjadi panduan sementara untuk enam baris S05 pada detik 23–35. Versi peninjauan memakai campuran tersebut. Versi M&E memuat musik dan efek tanpa dialog. Rekaman pengisi suara tim dan narasi demo belum tersedia. Tambahkan nama pengisi suara setelah rekaman mereka masuk ke versi akhir.
+
 ### Kontribusi Ustu
 
 Ustu menggunakan Codex dan Python API Blender untuk membuat tong, barikade dan lampu jalan di [Morioh.blend](assets/ustu/Morioh.blend), material prosedural, model mobil, detail trotoar, api, asap, percikan, uap, siluet massa, antarmuka pencarian arsip, animasi judul, tata cahaya dan kamera. Ustu menyediakan [Kickoff_RoboCup.blend](assets/ustu/Kickoff_RoboCup.blend) berisi arena, robot Sigmaban dan Booster K1 serta perlengkapan pertandingan. [Catatan produksi](docs/Ustu.md) menjelaskan proses integrasi dan penyuntingan.
 
-Scene utama menautkan gedung, kamar, gerobak dan ponsel dari berkas Didan. Tim menyesuaikan posisi dan material gerobak serta laptop dan memakai salinan properti untuk pengujian animasi. Kredit hynect dan Godspeed beserta lisensi CC BY 4.0 tercantum di bawah. Animasi pemain dan baliho Funny Valentine dari *Steel Ball Run* karya Hirohiko Araki mengikuti [serah terima Wayan](docs/Wayan_Handover.md). Tim masih perlu mengonfirmasi lisensi avatar dan izin publikasi baliho.
+Scene utama menautkan gedung, kamar, gerobak dan ponsel dari berkas Didan. Tim menyesuaikan posisi dan material gerobak serta laptop dan memakai salinan properti untuk pengujian animasi. Ustu menautkan kembali hierarki figur Mai dari Kost, menonaktifkan lapisan garis luar di Cycles dan menyesuaikan antarmuka dengan bidang layar laptop. Kredit hynect dan Godspeed beserta lisensi CC BY 4.0 tercantum di bawah. Animasi pemain dan baliho Funny Valentine dari *Steel Ball Run* karya Hirohiko Araki mengikuti [serah terima Wayan](docs/Wayan_Handover.md). Tim masih perlu mengonfirmasi lisensi avatar dan izin publikasi baliho.
 
 | Sumber OpenAI Sound dalam folder `audio/` | Penggunaan                  |
 | ------------------------------------------- | --------------------------- |
