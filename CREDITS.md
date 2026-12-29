@@ -2,9 +2,9 @@
 
 ## Audio dan produksi trailer
 
-Musik instrumental, suasana kota, sirene, dering telepon, ketikan, denting mangkuk, dan dua suara fiktif dibuat dengan OpenAI Sound untuk proyek ini. Dialog diadaptasi dari naskah S05 dalam *Trailer Mencuri SuPerSeNo – Rencana P3D FP*. Penyuntingan, filter telepon, dan pencampuran audio menggunakan FFmpeg. Hasil campuran stereo ada di [Morioh_mix.wav](audio/Morioh_mix.wav) dan teks dialog di [Dialog_ID.srt](audio/Dialog_ID.srt).
+**Musik v5.** Didan menyediakan [Heartache](audio/song.wav), komposisi Toby Fox untuk *Undertale* dalam aransemen orkestra oleh Karu. Lihat keterangan penggunaan pada butir 15. Suasana kota, sirene, dering telepon, ketikan dan denting mangkuk berasal dari OpenAI Sound.
 
-**Status audio v4, 28 Desember 2026.** Kedua suara OpenAI Sound menjadi panduan sementara untuk enam baris S05 pada detik 23–35. Versi peninjauan memakai campuran tersebut. Versi M&E memuat musik dan efek tanpa dialog. Rekaman pengisi suara tim dan narasi demo belum tersedia. Tambahkan nama pengisi suara setelah rekaman mereka masuk ke versi akhir.
+**Dialog S05, 29 Desember 2026.** Muhammad Hadidan Nurhaunan mengisi [suara pemain](audio/line_player.wav) pada baris 3. Suara teman di baris 1, 2, 4, 5 dan 6 masih memakai panduan OpenAI Sound sampai rekaman Ustu tersedia. Dialog diadaptasi dari *Trailer Mencuri SuPerSeNo – Rencana P3D FP*. Ustu menggunakan FFmpeg dengan bantuan Codex untuk memfilter suara teman, menurunkan musik selama percakapan dan menyelaraskan [campuran stereo](audio/Morioh_mix.wav) dengan [enam subtitle](audio/Dialog_ID.srt) pada detik 23–35.
 
 ### Kontribusi Ustu
 
@@ -14,12 +14,10 @@ Scene utama menautkan gedung, kamar, gerobak dan ponsel dari berkas Didan. Tim m
 
 | Sumber OpenAI Sound dalam folder `audio/` | Penggunaan                  |
 | ------------------------------------------- | --------------------------- |
-| `music-64s-a455ded3153c.wav`              | Musik trailer dan demo      |
 | `music-64s-4497e6b26175.wav`              | Suasana kota                |
 | `music-9s-fd2761674858.wav`               | Sirene                      |
 | `music-3.5s-fff3189faf5f.wav`             | Dering telepon              |
-| `music-30s-5168e131a3f9.wav`              | Suara teman melalui telepon |
-| `music-30s-e4e33feb654a.wav`              | Jawaban pemain              |
+| `music-30s-5168e131a3f9.wav`              | Panduan suara teman         |
 | `music-8.7s-6bea4a6c2d2b.wav`             | Ketikan                     |
 | `music-6s-aab04553ab59.wav`               | Denting sendok dan mangkuk  |
 
