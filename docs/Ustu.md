@@ -31,7 +31,7 @@ Di [Morioh.blend](../assets/ustu/Morioh.blend), sisi kiri memperlihatkan garis m
 | [Shader api](screenshots/ustu/U7_Shader_Api.png) | 161 | Hubungan Noise 4D, warna, kerapatan dan emisi pada Pijar 0 |
 | [Audio dan subtitle](screenshots/ustu/U8_Edit_Audio_Subtitle.png) | 676 | Enam strip teks, strip scene dan gelombang audio di Video Sequencer |
 
-V6 memakai Cycles dengan sampling adaptif hingga 64 sampel, OpenImageDenoise, batas delapan pantulan dan dua pantulan volume. Lapisan Pijar 3 disembunyikan dari sinar kamera untuk menghilangkan bidang gelap di api. Tiga lapisan lain membentuk nyala. Kamera close-up mengikuti mata pemain. Cahaya tambahan membentuk kontur wajah dan jaket, serta pantulan pada logam dan jalan. V6 mempertahankan audio dan waktu dialog v5, termasuk lima baris suara panduan.
+V6 memakai Cycles dengan sampling adaptif hingga 64 sampel, OpenImageDenoise, batas delapan pantulan dan dua pantulan volume. Lapisan Pijar 3 disembunyikan dari sinar kamera untuk menghilangkan bidang gelap di api. Tiga lapisan lain membentuk nyala. Kamera close-up mengikuti mata pemain. Cahaya tambahan membentuk kontur wajah dan jaket, serta pantulan pada logam dan jalan. V6 mempertahankan musik, efek dan waktu dialog v5. Ustu mengisi lima baris teman dan Didan menjawab pada baris ketiga. [Rekaman Ustu](../audio/line_friend.wav) sudah diselaraskan selama 12 detik mulai detik 23. Efek telepon diterapkan saat pencampuran.
 
 ### Hasil lokal v6
 
@@ -61,7 +61,7 @@ Versi lokal menggunakan basis `ee348b8`. M2A revisi Wayan dari `e0e3cfc` tampil 
 | `Teman_panduan_v5.wav` | Lima baris sementara dengan filter telepon |
 | `Demo_Ustu_v5.mp4` | Demo 56 detik untuk narasi langsung. Cuplikan api diperlambat agar pantulannya terlihat |
 
-Letakkan kedua WAV dialog 12 detik pada detik 23. Rekam teman dengan headphone mengikuti [waktu dialog](../audio/Dialog_ID.srt). Sisakan jeda untuk Didan. Ganti jalur panduan dengan rekaman Ustu dan terapkan filter telepon hanya pada rekaman teman. Gunakan satu latar M&E agar musik tidak bertumpuk. Perbarui `audio/Morioh_mix.wav`, MP4 dan kredit setelah mengganti suara.
+Untuk menyusun ulang v6, gunakan satu latar M&E. Letakkan `Ustu_telepon_v6.wav` dan `Didan_v5.wav` pada detik 23 sesuai [waktu dialog](../audio/Dialog_ID.srt). Keduanya berdurasi 12 detik dan sudah menyertakan jeda.
 
 ## Naskah demo Ustu
 
@@ -71,7 +71,7 @@ Letakkan kedua WAV dialog 12 detik pada detik 23. Rekam teman dengan headphone m
 
 **28–42 detik.** Saya memakai Codex untuk membantu menata adegan lewat Python di Blender. Cycles merender dua batch dengan 16 sampel per frame. Saya memeriksa bingkai laptop supaya tulisan tetap di layar dan tidak menembus tutupnya.
 
-**42–56 detik.** Saya menyelaraskan enam subtitle dengan dialog di detik 23 sampai 35. Didan mengisi suara pemain. Suara teman masih panduan. Terakhir, FFmpeg menggabungkan gambar dan suara menjadi trailer berdurasi 64 detik.
+**42–56 detik.** Saya menyelaraskan enam subtitle dengan dialog di detik 23 sampai 35. Didan mengisi suara pemain. Saya mengisi suara teman dengan efek telepon. Terakhir, FFmpeg menggabungkan gambar dan suara menjadi trailer berdurasi 64 detik.
 
 Untuk latihan kelompok, alokasikan sekitar dua menit bagi Ustu, termasuk demo 56 detik. Jelaskan dua perbaikan dengan frame 496 dan 994. Putar trailer sekali saat bagian hasil. Target keseluruhan kelompok 10–15 menit.
 
@@ -133,7 +133,7 @@ Gunakan Blender 5.2 dengan struktur folder repositori tetap utuh. Unduh objek Gi
 | Lampu jalan | [Mesh](Lampu_Jalan_mesh.jpg) | [Tiang](Lampu_Jalan_model.jpg) dan [detail optik](Optik_model.jpg) |
 | Lapangan | [Mesh](Lapangan_Robot_mesh.jpg) | [Lapangan robot](Lapangan_Robot_model.jpg) |
 
-**Slide 8.** Putar `renders/Mencuri_SuPerSeNo_v5.mp4` selama 64 detik. Untuk demonstrasi singkat, gunakan `renders/Demo_Ustu_v5.mp4` selama 56 detik. Render trailer memakai Cycles, OptiX pada RTX 4060 Laptop, 16 sampel per frame dan denoising untuk seluruh adegan.
+**Slide 8.** Putar `renders/Mencuri_SuPerSeNo_v6.mp4` selama 64 detik. Untuk demonstrasi singkat, gunakan `renders/Demo_Ustu_v5.mp4` selama 56 detik. Render trailer memakai Cycles, OptiX pada RTX 4060 Laptop, sampling adaptif hingga 64 sampel per frame dan OpenImageDenoise.
 
 **Slide 9.** Jelaskan pergantian layar pada 509 dan alasan menunda perpindahan kamera sampai 1394. Kendala lain saat produksi juga berkaitan dengan tekstur dan kamera. Tekstur kayu kamar merujuk ke folder Downloads pembuatnya. Material pengganti dibuat di scene utama agar aset sumber tetap utuh. Rak yang menutupi petunjuk dinaikkan. Sudut putar kamera di jendela dikoreksi dengan menyamakan tanda quaternion antar-keyframe.
 

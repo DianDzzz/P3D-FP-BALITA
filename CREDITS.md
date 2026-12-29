@@ -4,7 +4,7 @@
 
 **Musik v5.** Didan menyediakan [Heartache](audio/song.wav), komposisi Toby Fox untuk *Undertale* dalam aransemen orkestra oleh Karu. Lihat keterangan penggunaan pada butir 15. Suasana kota, sirene, dering telepon, ketikan dan denting mangkuk berasal dari OpenAI Sound.
 
-**Dialog S05, 29 Desember 2026.** Muhammad Hadidan Nurhaunan mengisi [suara pemain](audio/line_player.wav) pada baris 3. Suara teman di baris 1, 2, 4, 5 dan 6 masih memakai panduan OpenAI Sound sampai rekaman Ustu tersedia. Dialog diadaptasi dari *Trailer Mencuri SuPerSeNo – Rencana P3D FP*. Ustu menggunakan FFmpeg dengan bantuan Codex untuk memfilter suara teman, menurunkan musik selama percakapan dan menyelaraskan [campuran stereo](audio/Morioh_mix.wav) dengan [enam subtitle](audio/Dialog_ID.srt) pada detik 23–35.
+**Dialog S05, 29 Desember 2026.** Muhammad Hadidan Nurhaunan mengisi [suara pemain](audio/line_player.wav) pada baris 3. Ustu Bina Syahdiba mengisi [suara teman](audio/line_friend.wav) pada baris 1, 2, 4, 5 dan 6. Hanya suara teman yang memakai efek telepon di trailer v6. Dialog diadaptasi dari *Trailer Mencuri SuPerSeNo – Rencana P3D FP*. Ustu menggunakan FFmpeg dengan bantuan Codex untuk memfilter suara teman, menurunkan musik selama percakapan dan menyelaraskan [campuran stereo](audio/Morioh_mix.wav) dengan [enam subtitle](audio/Dialog_ID.srt) pada detik 23–35.
 
 ### Kontribusi Ustu
 
@@ -17,7 +17,7 @@ Scene utama menautkan gedung, kamar, gerobak dan ponsel dari berkas Didan. Tim m
 | `music-64s-4497e6b26175.wav`              | Suasana kota                |
 | `music-9s-fd2761674858.wav`               | Sirene                      |
 | `music-3.5s-fff3189faf5f.wav`             | Dering telepon              |
-| `music-30s-5168e131a3f9.wav`              | Panduan suara teman         |
+| `music-30s-5168e131a3f9.wav`              | Panduan v5, tidak dipakai di v6|
 | `music-8.7s-6bea4a6c2d2b.wav`             | Ketikan                     |
 | `music-6s-aab04553ab59.wav`               | Denting sendok dan mangkuk  |
 
