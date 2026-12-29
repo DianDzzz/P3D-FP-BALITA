@@ -2,6 +2,41 @@
 
 [Proyek Blender](../main/Trailer_Main.blend) · [Properti jalan](../assets/ustu/Morioh.blend) · [Lapangan RoboCup](../assets/ustu/Kickoff_RoboCup.blend) · [Kredit](../CREDITS.md) · [Repositori](https://github.com/DianDzzz/P3D-FP-BALITA)
 
+## Proses Ustu di Blender · v6
+
+[Buka proyek v6](../main/Trailer_Main_v6.blend) dengan Blender 5.2. Tangkapan layar ini berasal dari jendela Blender yang dibuka lewat skrip. Gambar lama dengan nama angka tetap tersedia untuk membandingkan hasil render v5.
+
+### Pemodelan properti jalan
+
+Di [Morioh.blend](../assets/ustu/Morioh.blend), sisi kiri memperlihatkan garis mesh dan sisi kanan memperlihatkan warna material di viewport Solid.
+
+[![Mesh dan material tong baja](screenshots/ustu/Model_Tong.png)](screenshots/ustu/Model_Tong.png)
+
+- [Tong baja](screenshots/ustu/Model_Tong.png) memperlihatkan profil melingkar, penguat horizontal dan lubang ventilasi.
+- [Barikade](screenshots/ustu/Model_Barikade.png) memperlihatkan kaki silang, papan bergaris dan lampu peringatan.
+- [Lampu jalan](screenshots/ustu/Model_Lampu_Jalan.png) memperlihatkan tiang, penyangga diagonal dan rumah LED.
+
+### Kamera, pencahayaan, render dan penyuntingan
+
+[![Kamera telepon dan panel fokus di Blender](screenshots/ustu/U3_Fokus_Kamera.png)](screenshots/ustu/U3_Fokus_Kamera.png)
+
+| Tampilan Blender | Frame | Yang diperiksa |
+|---|---:|---|
+| [Lapangan RoboCup](screenshots/ustu/U1_Lapangan_RoboCup.png) | 32 | Skala lapangan dan jarak dari gedung di seberang jalan |
+| [Pencahayaan tong](screenshots/ustu/U2_Pencahayaan_Api.png) | 161 | Keyframe daya lampu Api. Volume disembunyikan di viewport Solid agar properti terlihat |
+| [Fokus kamera](screenshots/ustu/U3_Fokus_Kamera.png) | 676 | Target fokus mengikuti tulang RightEye saat pemain menelepon |
+| [Layar laptop](screenshots/ustu/U4_Antarmuka_Laptop.png) | 1034 | Teks hasil pencarian mengikuti kemiringan bidang LCD |
+| [Kamera sekretariat](screenshots/ustu/U5_Kamera_Sekretariat.png) | 1225 | Pergantian ke sudut lebar agar nama gedung terbaca |
+| [Pengaturan Cycles](screenshots/ustu/U6_Cycles_Render.png) | 1374 | Sampling adaptif dan batas sampel di panel Render |
+| [Shader api](screenshots/ustu/U7_Shader_Api.png) | 161 | Hubungan Noise 4D, warna, kerapatan dan emisi pada Pijar 0 |
+| [Audio dan subtitle](screenshots/ustu/U8_Edit_Audio_Subtitle.png) | 676 | Enam strip teks, strip scene dan gelombang audio di Video Sequencer |
+
+V6 memakai Cycles dengan sampling adaptif hingga 64 sampel, OpenImageDenoise, batas delapan pantulan dan dua pantulan volume. Lapisan Pijar 3 disembunyikan dari sinar kamera untuk menghilangkan bidang gelap di api. Tiga lapisan lain membentuk nyala. Kamera close-up mengikuti mata pemain. Cahaya tambahan membentuk kontur wajah dan jaket, serta pantulan pada logam dan jalan. V6 mempertahankan audio dan waktu dialog v5, termasuk lima baris suara panduan.
+
+### Hasil lokal v6
+
+Putar `renders/Mencuri_SuPerSeNo_v6.mp4` untuk trailer dengan dialog atau `renders/Mencuri_SuPerSeNo_v6_ME.mp4` untuk musik dan efek saja. Kedua video berdurasi 64 detik pada 1920 × 1080 dan 24 fps, termasuk enam subtitle. Seluruh 1.536 PNG dan kedua MP4 berhasil didekode. Perbandingan adegan tong ada di `renders/Api_v5_v6.mp4`. Folder `renders/` diabaikan Git.
+
 ## Peninjauan v5 · 29 Desember 2026
 
 [Bahan teknis untuk Didan](Proses_Ustu_v5.pptx) · [Kontak tangan dan ponsel](screenshots/ustu/M2A_v5.jpg) · [Naskah demo](#naskah-demo-ustu)
