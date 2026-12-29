@@ -8,24 +8,23 @@
 
 ### Kontribusi Ustu
 
-Ustu menggunakan Codex dan Python API Blender untuk membuat tong, barikade dan lampu jalan di [Morioh.blend](assets/ustu/Morioh.blend), material prosedural, model mobil, detail trotoar, api, asap, percikan, uap, siluet massa, antarmuka pencarian arsip, animasi judul, tata cahaya dan kamera. Ustu menyediakan [Kickoff_RoboCup.blend](assets/ustu/Kickoff_RoboCup.blend) berisi arena, robot Sigmaban dan Booster K1 serta perlengkapan pertandingan. [Catatan produksi](docs/Ustu.md) menjelaskan proses integrasi dan penyuntingan.
+Ustu menggunakan Codex dan Python API Blender untuk membuat tong, barikade dan lampu jalan di [Morioh.blend](assets/ustu/Morioh.blend), material prosedural, model mobil, detail trotoar, api, asap, percikan, uap, siluet massa, antarmuka pencarian arsip, animasi judul, tata cahaya dan kamera. Ustu menyediakan [Kickoff_RoboCup.blend](assets/ustu/Kickoff_RoboCup.blend) berisi arena, robot Sigmaban dan Booster K1 serta perlengkapan pertandingan.
 
-Scene utama menautkan gedung, kamar, gerobak dan ponsel dari berkas Didan. Tim menyesuaikan posisi dan material gerobak serta laptop dan memakai salinan properti untuk pengujian animasi. Ustu menautkan kembali hierarki figur Mai dari Kost, menonaktifkan lapisan garis luar di Cycles dan menyesuaikan antarmuka dengan bidang layar laptop. Kredit hynect dan Godspeed beserta lisensi CC BY 4.0 tercantum di bawah. Animasi pemain dan baliho Funny Valentine dari *Steel Ball Run* karya Hirohiko Araki mengikuti [serah terima Wayan](docs/Wayan_Handover.md). Tim masih perlu mengonfirmasi lisensi avatar dan izin publikasi baliho.
+Scene utama menautkan gedung, kamar, gerobak dan ponsel dari berkas Didan. Tim menyesuaikan posisi dan material gerobak serta laptop dan memakai salinan properti untuk pengujian animasi. Ustu menautkan kembali hierarki figur Mai dari Kost, menonaktifkan lapisan garis luar di Cycles dan menyesuaikan antarmuka dengan bidang layar laptop. Kredit hynect dan Godspeed beserta lisensi CC BY 4.0 tercantum di bawah. Animasi pemain dan baliho Funny Valentine dari *Steel Ball Run* karya Hirohiko Araki. Karakter Funny Valentine merupakan sepenuhnya milik Hirohiko Araki sensei. Animasi pemain menggunakan keyframe dan interpolasi serta Action dan NLA.
 
-| Sumber OpenAI Sound dalam folder `audio/` | Penggunaan                  |
-| ------------------------------------------- | --------------------------- |
-| `music-64s-4497e6b26175.wav`              | Suasana kota                |
-| `music-9s-fd2761674858.wav`               | Sirene                      |
-| `music-3.5s-fff3189faf5f.wav`             | Dering telepon              |
-| `music-30s-5168e131a3f9.wav`              | Panduan v5, tidak dipakai di v6|
-| `music-8.7s-6bea4a6c2d2b.wav`             | Ketikan                     |
-| `music-6s-aab04553ab59.wav`               | Denting sendok dan mangkuk  |
+| Sumber OpenAI Sound dalam folder `audio/` | Penggunaan                 |
+| ------------------------------------------- | -------------------------- |
+| `music-64s-4497e6b26175.wav`              | Suasana kota               |
+| `music-9s-fd2761674858.wav`               | Sirene                     |
+| `music-3.5s-fff3189faf5f.wav`             | Dering telepon             |
+| `music-8.7s-6bea4a6c2d2b.wav`             | Ketikan                    |
+| `music-6s-aab04553ab59.wav`               | Denting sendok dan mangkuk |
 
 ## Aset eksternal
 
 Dibawah adalah list asset yang kami gunakan dari online, terdapat dari Sketchfab, Poly Haven, 3dsky, Free3D, dan Unity Asset Store.
 
-1. Karakter Utama: [sketchfab.com/3d-models/ready-player-me-male-avatar-vrchatgame-f3a7ba3f857646598120cd195348cae6](https://sketchfab.com/3d-models/ready-player-me-male-avatar-vrchatgame-f3a7ba3f857646598120cd195348cae6)
+1. Karakter Utama: CC Attribution-NonCommercial-ShareAlike [sketchfab.com/3d-models/ready-player-me-male-avatar-vrchatgame-f3a7ba3f857646598120cd195348cae6](https://sketchfab.com/3d-models/ready-player-me-male-avatar-vrchatgame-f3a7ba3f857646598120cd195348cae6)
 2. Gerobak Bakso, Botol Saus, Meja, Kursi, Mangkok, dan Kotak Tisu: [sketchfab.com/3d-models/pedagang-kaki-lima-street-vendor-8ac5dd0530304083abbc3a6afb72ced1](https://sketchfab.com/3d-models/pedagang-kaki-lima-street-vendor-8ac5dd0530304083abbc3a6afb72ced1) - This work is based on "Pedagang Kaki Lima / Street Vendor" (https://sketchfab.com/3d-models/pedagang-kaki-lima-street-vendor-8ac5dd0530304083abbc3a6afb72ced1) by hynect (https://sketchfab.com/afrizharyan) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
 3. Gedung Pemerintah: [assetstore.unity.com/packages/3d/environments/urban/vrbn-studios-free-buildings-urp-bundle-001-264015](https://assetstore.unity.com/packages/3d/environments/urban/vrbn-studios-free-buildings-urp-bundle-001-264015)
 4. Laptop Karakter Utama: [sketchfab.com/3d-models/laptop-3d-model-asus-tuf-dash-f15-2022-4e80289a455f403fabe181211b10b98e](https://sketchfab.com/3d-models/laptop-3d-model-asus-tuf-dash-f15-2022-4e80289a455f403fabe181211b10b98e) - This work is based on "LAPTOP 3D MODEL (Asus Tuf Dash F15 2022)" (https://sketchfab.com/3d-models/laptop-3d-model-asus-tuf-dash-f15-2022-4e80289a455f403fabe181211b10b98e) by Godspeed (https://sketchfab.com/godspeedx14) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
@@ -49,4 +48,4 @@ Dibawah adalah list asset yang kami gunakan dari online, terdapat dari Sketchfab
     - Rough White Wall Plaster, oleh Can Of Textures (id f2648fcb-c4bb-473d-976c-3ec280dc4dd1)
     - Warm Beige Grunge Concrete, oleh stray designer (id 167bdc38-38d6-4336-893f-4aa02f5ae333)
     - White office wall, oleh Rafayellow Donatelo (id b5770297-5716-4fa1-94c5-6b4940386d52)
-15. Heartache (Song): 🎶 Terms of Use of music in rendered video | 🎺 Feel free to use this in your own content as long as you provide proper credits to me, and the original artists/composers. Do not reupload these as is, or as part of compilation videos. I am not responsible for any copyright-related issues initiated by third parties. The original music is By Toby Fox but this version is the orchestral version By Karu. the song named Heartache for game undertale.
+15. Heartache (Song): 🎶 Terms of Use of music in rendered video | 🎺 Feel free to use this in your own content as long as you provide proper credits to me, and the original artists/composers. Do not reupload these as is, or as part of compilation videos. I am not responsible for any copyright-related issues initiated by third parties. The original music is By Toby Fox [video link](https://www.youtube.com/watch?v=XJ9XtKJHvjQ) but this version is the orchestral version By Karu [video link](https://www.youtube.com/watch?v=nCEemcXzERk). the song named Heartache for game undertale.
